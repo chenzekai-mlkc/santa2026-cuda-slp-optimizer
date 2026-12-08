@@ -1,0 +1,6 @@
+# Core numerical & JIT acceleration
+numpy>=2.0
+numba>=0.60
+
+# GPU acceleration (PyTorch CUDA 12.x; also bundles nvrtc64_120_0.dll for native sm_89 kernels)
+torch>=2.5

@@ -1,0 +1,28 @@
+# Python / Numba caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.nbc
+*.nbi
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Kaggle competition raw data & generated solution dumps (reproducible via CLI)
+data/
+best_solutions/
+submissions/
+reports/scored_features.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp

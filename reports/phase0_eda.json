@@ -1,0 +1,696 @@
+{
+  "scored_count": 1000,
+  "practice_count": 200,
+  "sample_total_steps": 1490379,
+  "sample_max_steps": 2873,
+  "sample_max_bytes": 34477,
+  "trivial_lower_bound_sum": 26898,
+  "total_target_bits": 1008549,
+  "sample_ops_per_target_bit": 1.4777457515698296,
+  "registers_always": [
+    48
+  ],
+  "max_start_plus_target": 38,
+  "min_spare_registers_if_all_kept": 10,
+  "headroom_quantiles": {
+    "min": 1.0,
+    "p10": 1.024314168935752,
+    "p25": 1.2932470346223084,
+    "median": 2.235681742351222,
+    "p75": 3.092212280529285,
+    "p90": 3.634525121497073,
+    "max": 5.0
+  },
+  "tight_headroom_counts": {
+    "<=1.05": 126,
+    "<=1.20": 215,
+    "<=2.00": 437
+  },
+  "raw_data_verification": {
+    "puzzles_csv": {
+      "columns": [
+        "id",
+        "starting_values",
+        "targets",
+        "value_limit",
+        "registers"
+      ],
+      "rows": 1000,
+      "has_utf8_bom": false,
+      "crlf_line_endings": true,
+      "registers_values": [
+        48
+      ],
+      "dup_starts_count": 0,
+      "dup_targets_count": 0,
+      "unsorted_starts_count": 0,
+      "unsorted_targets_count": 0,
+      "vlim_equals_max_target_count": 2
+    },
+    "practice_puzzles_csv": {
+      "columns": [
+        "id",
+        "starting_values",
+        "targets",
+        "value_limit",
+        "registers",
+        "family",
+        "design_tier",
+        "lower_bound"
+      ],
+      "rows": 200,
+      "has_utf8_bom": false,
+      "crlf_line_endings": true,
+      "registers_values": [
+        48
+      ],
+      "dup_starts_count": 0,
+      "dup_targets_count": 0,
+      "unsorted_starts_count": 0,
+      "unsorted_targets_count": 0,
+      "vlim_equals_max_target_count": 3
+    },
+    "sample_submission_csv": {
+      "columns": [
+        "id",
+        "program"
+      ],
+      "rows": 1000,
+      "has_utf8_bom": false,
+      "crlf_line_endings": true,
+      "header_exact_match": true,
+      "exact_id_order_match": true,
+      "compact_json_all": true,
+      "instruction_schema": "[\"op\", i, j, d] with op in {\"+\", \"-\", \"*\", \"/\"}",
+      "ops_used_in_sample": [
+        "*",
+        "+",
+        "/"
+      ],
+      "total_instructions": 1490379,
+      "self_overwrite_instrs": 1462481,
+      "puzzles_with_transient_targets": 996
+    },
+    "starting_values_target_overlap": {
+      "scored_overlap_count": 4,
+      "scored_overlap_puzzles": [
+        {
+          "id": "scored_0348",
+          "overlap": [
+            1
+          ],
+          "not_reproduced": [],
+          "sample_steps": 7
+        },
+        {
+          "id": "scored_0597",
+          "overlap": [
+            3
+          ],
+          "not_reproduced": [
+            3
+          ],
+          "sample_steps": 12
+        },
+        {
+          "id": "scored_0798",
+          "overlap": [
+            15
+          ],
+          "not_reproduced": [
+            15
+          ],
+          "sample_steps": 8
+        },
+        {
+          "id": "scored_0931",
+          "overlap": [
+            5
+          ],
+          "not_reproduced": [
+            5
+          ],
+          "sample_steps": 5
+        }
+      ],
+      "sample_not_reproduced_count": 3,
+      "sample_not_reproduced_ids": [
+        "scored_0597",
+        "scored_0798",
+        "scored_0931"
+      ],
+      "practice_overlap_count": 6,
+      "practice_overlap_puzzles": [
+        {
+          "id": "practice_0047",
+          "overlap": [
+            5
+          ],
+          "n_targets": 3,
+          "n_remaining": 2,
+          "lower_bound": 2
+        },
+        {
+          "id": "practice_0125",
+          "overlap": [
+            7
+          ],
+          "n_targets": 3,
+          "n_remaining": 2,
+          "lower_bound": 2
+        },
+        {
+          "id": "practice_0128",
+          "overlap": [
+            3
+          ],
+          "n_targets": 2,
+          "n_remaining": 1,
+          "lower_bound": 1
+        },
+        {
+          "id": "practice_0140",
+          "overlap": [
+            9
+          ],
+          "n_targets": 2,
+          "n_remaining": 1,
+          "lower_bound": 1
+        },
+        {
+          "id": "practice_0169",
+          "overlap": [
+            5
+          ],
+          "n_targets": 4,
+          "n_remaining": 3,
+          "lower_bound": 3
+        },
+        {
+          "id": "practice_0175",
+          "overlap": [
+            1
+          ],
+          "n_targets": 4,
+          "n_remaining": 3,
+          "lower_bound": 3
+        }
+      ],
+      "practice_with_lower_bound_count": 200,
+      "practice_lb_matches_remaining": 200,
+      "practice_lb_matches_all_targets": 194,
+      "starting_values_satisfy_targets": true
+    }
+  },
+  "starting_values_summary": {
+    "n_starts_quantiles": {
+      "min": 1.0,
+      "p10": 2.0,
+      "p25": 2.0,
+      "median": 3.0,
+      "p75": 5.0,
+      "p90": 5.0,
+      "max": 8.0
+    },
+    "n_starts_counts": {
+      "1": 39,
+      "2": 226,
+      "3": 236,
+      "4": 246,
+      "5": 197,
+      "6": 48,
+      "7": 7,
+      "8": 1
+    },
+    "min_start_quantiles": {
+      "min": 1.0,
+      "p10": 3.0,
+      "p25": 4.0,
+      "median": 9.0,
+      "p75": 25.0,
+      "p90": 476.0,
+      "max": 1952.0
+    },
+    "max_start_quantiles": {
+      "min": 1.0,
+      "p10": 15.0,
+      "p25": 22.0,
+      "median": 30.0,
+      "p75": 34.0,
+      "p90": 1684.0,
+      "max": 1998.0
+    },
+    "contains_one_count": 4,
+    "max_start_regimes": {
+      "small_le_34": {
+        "count": 758,
+        "min": 1,
+        "max": 34
+      },
+      "mid_35_79": {
+        "count": 0,
+        "min": null,
+        "max": null
+      },
+      "large_ge_80": {
+        "count": 242,
+        "min": 156,
+        "max": 1998
+      }
+    },
+    "div_by_start_frac_quantiles": {
+      "min": 0.0,
+      "p10": 0.0,
+      "p25": 0.06666666666666667,
+      "median": 0.2857142857142857,
+      "p75": 0.4666666666666667,
+      "p90": 0.625,
+      "max": 1.0
+    },
+    "div_by_start_ge_50pct_count": 222,
+    "div_by_start_eq_100pct_count": 2
+  },
+  "target_count_vs_registers": {
+    "registers_always": [
+      48
+    ],
+    "n_targets_quantiles": {
+      "min": 1.0,
+      "p10": 11.0,
+      "p25": 28.0,
+      "median": 30.0,
+      "p75": 31.0,
+      "p90": 32.0,
+      "max": 32.0
+    },
+    "n_targets_counts": {
+      "1": 2,
+      "2": 4,
+      "3": 5,
+      "4": 5,
+      "6": 17,
+      "7": 18,
+      "8": 13,
+      "9": 10,
+      "10": 20,
+      "11": 19,
+      "12": 12,
+      "13": 10,
+      "14": 6,
+      "15": 1,
+      "16": 3,
+      "17": 3,
+      "18": 2,
+      "28": 178,
+      "29": 161,
+      "30": 164,
+      "31": 159,
+      "32": 188
+    },
+    "n_targets_buckets": {
+      "1-4 (tiny)": 16,
+      "5-18 (medium)": 134,
+      "19-27 (mid-large)": 0,
+      "28-32 (large)": 850
+    },
+    "n_remaining_quantiles": {
+      "min": 1.0,
+      "p10": 11.0,
+      "p25": 28.0,
+      "median": 30.0,
+      "p75": 31.0,
+      "p90": 32.0,
+      "max": 32.0
+    },
+    "start_plus_target_quantiles": {
+      "min": 2.0,
+      "p10": 15.0,
+      "p25": 31.0,
+      "median": 33.0,
+      "p75": 35.0,
+      "p90": 36.0,
+      "max": 38.0
+    },
+    "max_start_plus_target": 38,
+    "min_spare_registers_if_all_kept": 10,
+    "all_fit_in_registers_count": 1000
+  },
+  "number_theory_and_dag_structure": {
+    "smooth200_bits_frac": {
+      "quantiles": {
+        "min": 0.0876,
+        "p10": 0.1366,
+        "p25": 0.1754,
+        "median": 0.2529,
+        "p75": 0.3739,
+        "p90": 0.4978,
+        "max": 1.0
+      },
+      "ge_0_50_count": 100,
+      "ge_0_90_count": 19
+    },
+    "div_by_start_frac": {
+      "quantiles": {
+        "min": 0.0,
+        "p10": 0.0,
+        "p25": 0.0667,
+        "median": 0.2857,
+        "p75": 0.4667,
+        "p90": 0.625,
+        "max": 1.0
+      },
+      "ge_0_50_count": 222,
+      "eq_1_00_count": 2
+    },
+    "exact_div_pairs": {
+      "nonzero_puzzles": 46,
+      "total": 62,
+      "median": 0.0,
+      "p90": 0.0,
+      "max": 4
+    },
+    "high_gcd_pairs": {
+      "nonzero_puzzles": 276,
+      "total": 617,
+      "median": 0.0,
+      "p90": 2.0,
+      "max": 15
+    },
+    "close_diff_adj": {
+      "nonzero_puzzles": 723,
+      "total": 2382,
+      "median": 1.5,
+      "p90": 6.0,
+      "max": 19
+    },
+    "near_mult_pairs": {
+      "nonzero_puzzles": 838,
+      "total": 20461,
+      "median": 7.0,
+      "p90": 42.0,
+      "max": 275
+    },
+    "perfect_power_targets": {
+      "nonzero_puzzles": 48,
+      "total": 52,
+      "median": 0.0,
+      "p90": 0.0,
+      "max": 2
+    }
+  },
+  "vlim_buckets": {
+    "<=1e2": 16,
+    "(1e2, 1e6]": 16,
+    "(1e6, 1e10]": 136,
+    "(1e10, 1e14]": 298,
+    "(1e14, 1e18]": 534
+  },
+  "practice_confusion": {
+    "independent": {
+      "independent": 45
+    },
+    "mixed": {
+      "mixed_dag": 45,
+      "shared_dag": 3
+    },
+    "multiplicative": {
+      "mixed_dag": 9,
+      "multiplicative_or_dense_dag": 28,
+      "shared_dag": 3
+    },
+    "shared": {
+      "multiplicative_or_dense_dag": 19,
+      "mixed_dag": 9,
+      "shared_dag": 23
+    },
+    "tiny": {
+      "tiny": 16
+    }
+  },
+  "inferred_families": {
+    "independent": {
+      "count": 242,
+      "sample_steps": 478088,
+      "sample_steps_pct": 32.07828344333891,
+      "median_sample_steps": 2099.5,
+      "median_max_bits": 50.0,
+      "median_max_start": 1569.0,
+      "median_near_mult": 0.0,
+      "median_close_diff": 0.0,
+      "median_smooth_frac": 0.1527,
+      "exact_div_puzzles": 0,
+      "high_gcd_puzzles": 0,
+      "perfect_power_puzzles": 0
+    },
+    "mixed_dag": {
+      "count": 332,
+      "sample_steps": 495000,
+      "sample_steps_pct": 33.21302836392622,
+      "median_sample_steps": 1556.0,
+      "median_max_bits": 49.0,
+      "median_max_start": 27.0,
+      "median_near_mult": 4.0,
+      "median_close_diff": 1.0,
+      "median_smooth_frac": 0.2496,
+      "exact_div_puzzles": 5,
+      "high_gcd_puzzles": 73,
+      "perfect_power_puzzles": 10
+    },
+    "multiplicative_or_dense_dag": {
+      "count": 242,
+      "sample_steps": 278549,
+      "sample_steps_pct": 18.68980977321876,
+      "median_sample_steps": 1078.5,
+      "median_max_bits": 40.5,
+      "median_max_start": 28.0,
+      "median_near_mult": 36.0,
+      "median_close_diff": 4.0,
+      "median_smooth_frac": 0.3886,
+      "exact_div_puzzles": 27,
+      "high_gcd_puzzles": 152,
+      "perfect_power_puzzles": 15
+    },
+    "shared_dag": {
+      "count": 168,
+      "sample_steps": 238576,
+      "sample_steps_pct": 16.00774031303447,
+      "median_sample_steps": 1483.0,
+      "median_max_bits": 49.5,
+      "median_max_start": 28.0,
+      "median_near_mult": 13.0,
+      "median_close_diff": 3.0,
+      "median_smooth_frac": 0.285,
+      "exact_div_puzzles": 5,
+      "high_gcd_puzzles": 51,
+      "perfect_power_puzzles": 10
+    },
+    "tiny": {
+      "count": 16,
+      "sample_steps": 166,
+      "sample_steps_pct": 0.011138106481639905,
+      "median_sample_steps": 10.0,
+      "median_max_bits": 4.0,
+      "median_max_start": 6.5,
+      "median_near_mult": 2.0,
+      "median_close_diff": 2.0,
+      "median_smooth_frac": 1.0,
+      "exact_div_puzzles": 9,
+      "high_gcd_puzzles": 0,
+      "perfect_power_puzzles": 13
+    }
+  },
+  "bit_buckets": {
+    "01_tiny(<=10b)": {
+      "count": 16,
+      "sample_steps": 166,
+      "sample_steps_pct": 0.01
+    },
+    "02_small(11-25b)": {
+      "count": 80,
+      "sample_steps": 18664,
+      "sample_steps_pct": 1.25
+    },
+    "03_medium(26-40b)": {
+      "count": 267,
+      "sample_steps": 305863,
+      "sample_steps_pct": 20.52
+    },
+    "04_large(41-52b)": {
+      "count": 346,
+      "sample_steps": 559569,
+      "sample_steps_pct": 37.55
+    },
+    "05_xlarge(53-60b)": {
+      "count": 291,
+      "sample_steps": 606117,
+      "sample_steps_pct": 40.67
+    }
+  },
+  "top15_sample_cost": [
+    {
+      "id": "scored_0183",
+      "sample_steps": 2873,
+      "inferred_family": "independent",
+      "n_starts": 1,
+      "max_start": 1569,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 1.0,
+      "headroom": 1.001
+    },
+    {
+      "id": "scored_0051",
+      "sample_steps": 2860,
+      "inferred_family": "independent",
+      "n_starts": 2,
+      "max_start": 1711,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.73,
+      "headroom": 1.007
+    },
+    {
+      "id": "scored_0729",
+      "sample_steps": 2849,
+      "inferred_family": "independent",
+      "n_starts": 2,
+      "max_start": 912,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.9,
+      "headroom": 1.034
+    },
+    {
+      "id": "scored_0774",
+      "sample_steps": 2845,
+      "inferred_family": "independent",
+      "n_starts": 3,
+      "max_start": 1592,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.97,
+      "headroom": 1.006
+    },
+    {
+      "id": "scored_0255",
+      "sample_steps": 2839,
+      "inferred_family": "independent",
+      "n_starts": 5,
+      "max_start": 1998,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.76,
+      "headroom": 1.001
+    },
+    {
+      "id": "scored_0218",
+      "sample_steps": 2837,
+      "inferred_family": "independent",
+      "n_starts": 1,
+      "max_start": 252,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.91,
+      "headroom": 1.006
+    },
+    {
+      "id": "scored_0269",
+      "sample_steps": 2818,
+      "inferred_family": "independent",
+      "n_starts": 3,
+      "max_start": 1710,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.87,
+      "headroom": 1.007
+    },
+    {
+      "id": "scored_0450",
+      "sample_steps": 2816,
+      "inferred_family": "independent",
+      "n_starts": 5,
+      "max_start": 1120,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.86,
+      "headroom": 1.056
+    },
+    {
+      "id": "scored_0321",
+      "sample_steps": 2810,
+      "inferred_family": "independent",
+      "n_starts": 4,
+      "max_start": 1519,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.87,
+      "headroom": 1.019
+    },
+    {
+      "id": "scored_0744",
+      "sample_steps": 2810,
+      "inferred_family": "independent",
+      "n_starts": 3,
+      "max_start": 1482,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.85,
+      "headroom": 1.001
+    },
+    {
+      "id": "scored_0129",
+      "sample_steps": 2794,
+      "inferred_family": "independent",
+      "n_starts": 6,
+      "max_start": 1424,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.94,
+      "headroom": 1.025
+    },
+    {
+      "id": "scored_0069",
+      "sample_steps": 2787,
+      "inferred_family": "independent",
+      "n_starts": 4,
+      "max_start": 987,
+      "n_targets": 32,
+      "max_bits": 60,
+      "log10_span": 0.96,
+      "headroom": 1.001
+    },
+    {
+      "id": "scored_0982",
+      "sample_steps": 2765,
+      "inferred_family": "independent",
+      "n_starts": 1,
+      "max_start": 1400,
+      "n_targets": 31,
+      "max_bits": 60,
+      "log10_span": 0.8,
+      "headroom": 1.054
+    },
+    {
+      "id": "scored_0638",
+      "sample_steps": 2752,
+      "inferred_family": "independent",
+      "n_starts": 4,
+      "max_start": 1754,
+      "n_targets": 31,
+      "max_bits": 60,
+      "log10_span": 0.92,
+      "headroom": 1.006
+    },
+    {
+      "id": "scored_0762",
+      "sample_steps": 2748,
+      "inferred_family": "independent",
+      "n_starts": 2,
+      "max_start": 1405,
+      "n_targets": 31,
+      "max_bits": 60,
+      "log10_span": 0.82,
+      "headroom": 1.001
+    }
+  ]
+}
